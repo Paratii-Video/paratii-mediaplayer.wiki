@@ -5,4 +5,4 @@ Here's where we'll track performance and size metrics for ongoing versions of th
 | ------------- |:-------------:| :-----------: |:--------------------:  | :-------------------:| :--: |
 | 0.0.1         | ?             | ?             |                   ?    |                     ?|  ?|
 | 0.0.2         | 10/02/18      | Integration with clappr   |    10.xmb (@ya7ya help specify plz)         |                     ?|  ?|
-| 0.0.2         | 20/02/18             | @ya7ya's optimis. - I can't find the PR   |    8.xMb        |                     ?|  ?|
+| 0.0.2         | 20/02/18             | https://github.com/Paratii-Video/paratii-portal/issues/194#issue-298619300   |    8.5Mb        |                     ?|  ?|
