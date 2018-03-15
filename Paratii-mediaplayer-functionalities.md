@@ -13,7 +13,16 @@
 - Change the quality of the video
 - Activate full-screen mode (only available if the full-screen mode is not activated)
 - Desactivate full-screen mode (only available if the full-screen mode is already activated)
+- Loop mode
 - Activate Chromecast **_(future)_**
+- Next video (if the video is played inside a playlist)
+
+### Basic player external options (as for the Legacy player)
+
+- Autoplay
+- Loop mode
+- Playsinline (just for iOs)
+- Fullscreen capable
 
 ### Social/portal related interactions
 
