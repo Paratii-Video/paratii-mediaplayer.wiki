@@ -33,9 +33,10 @@
 - Activate my account on this device (only available if my account is not activated on the device) **_(future)_**
 - Buy a video **_(future)_**
 - Go directly to the URL address that the current video is located on the portal
+- Related Videos  **_(future)_**
 
 ### Other interactions
 
-- Peer-to-peer statistics 
+- Peer-to-peer statistics  **_(future)_**
 
 
