@@ -15,7 +15,8 @@
 - Desactivate full-screen mode (only available if the full-screen mode is already activated)
 - Loop mode
 - Activate Chromecast **_(future)_**
-- Next video (if the video is played inside a playlist)
+- Next video (if the video is played inside a playlist) **_(future)_**
+
 
 ### Basic player external options (as for the Legacy player)
 
@@ -34,6 +35,7 @@
 - Buy a video **_(future)_**
 - Go directly to the URL address that the current video is located on the portal
 - Related Videos  **_(future)_**
+
 
 ### Other interactions
 
