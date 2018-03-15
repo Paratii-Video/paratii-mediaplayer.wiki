@@ -1,11 +1,11 @@
-Paratii-mediaplayer funcionalities
+**Paratii-mediaplayer funcionalities**
 
-Basic player non-interactive functionalities (the user has no way to interact with it)
+**Basic player non-interactive functionalities (the user has no way to interact with it)**
 
 - The current frame-time of the video/ Entire duration of it
 - Title of the video
 
-Basic player interactions (the user has some way to interact with it)
+**Basic player interactions (the user has some way to interact with it)**
 
 - Play (only when if the video is paused)
 - Pause (only when if the video is playing)
@@ -17,7 +17,7 @@ Basic player interactions (the user has some way to interact with it)
 - Desactivate full-screen mode (only available if the full-screen mode is already activated)
 - Activate Chromecast **_(future)_**
 
-Social/portal related interactions
+**Social/portal related interactions**
 
 - Share the URL of the video with someone else
 - Activated watch later **_(future)_**
