@@ -34,3 +34,8 @@
 - Buy a video **_(future)_**
 - Go directly to the URL address that the current video is located on the portal
 
+### Other interactions
+
+- Peer-to-peer statistics 
+
+
